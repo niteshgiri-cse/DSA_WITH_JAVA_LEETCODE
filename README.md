@@ -407,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0682-baseball-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0155-min-stack) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0304-range-sum-query-2d-immutable](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0304-range-sum-query-2d-immutable) |
 | [0705-design-hashset](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0705-design-hashset) |
