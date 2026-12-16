@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0706-design-hashmap) |
 | [0733-flood-fill](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0912-sort-an-array) |
@@ -449,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
 |  |
@@ -564,4 +566,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0069-sqrtx) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
