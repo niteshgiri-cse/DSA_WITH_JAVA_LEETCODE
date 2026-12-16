@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/2596-check-knight-tour-configuration) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Depth-First Search
 |  |
 | ------- |
