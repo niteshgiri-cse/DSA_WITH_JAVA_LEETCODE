@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1046-last-stone-weight](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1046-last-stone-weight) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2596-check-knight-tour-configuration](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/2596-check-knight-tour-configuration) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
