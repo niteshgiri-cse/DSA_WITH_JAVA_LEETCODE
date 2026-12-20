@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -561,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/0062-unique-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/niteshgiri-cse/DSA_WITH_JAVA_LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Enumeration
 |  |
